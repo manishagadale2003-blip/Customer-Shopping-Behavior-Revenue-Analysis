@@ -47,7 +47,7 @@ Built a 3-page interactive report with dynamic filters for **Gender**, **Season*
 
 
 ### Executive Overview
-![Executive Overview]
+![Executive Overview]executive_overview_ss_dashbord_1.png
 
 ### Customer Intelligence
 ![Customer Intelligence]
